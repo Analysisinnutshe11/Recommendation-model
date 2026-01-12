@@ -1,0 +1,104 @@
+,career_title,Skills Required,Primary Skills,Secondary Skills,automation_risk,tech/non-tech,average_salary,market_demand,future_growth_scope,upskilling_need_per_year,experience_level,Industry
+0,Software Developer,"['Python', 'Java', 'C++', 'Git', 'VS Code', 'JavaScript', 'SQL', 'Docker']","['Python', 'Java']","['C++', 'Git', 'VS Code', 'SQL']",4,Tech,1800000,9,9,8,0,IT
+1,Frontend Engineer,"['JavaScript', 'React', 'HTML', 'CSS', 'Vue.js', 'Angular', 'Git', 'VS Code']","['JavaScript', 'React']","['HTML', 'CSS', 'Vue.js', 'Angular', 'Git']",3,Tech,1500000,8,8,8,0,IT
+2,Backend Engineer,"['Python', 'Java', 'Node.js', 'SQL', 'MongoDB', 'Docker', 'AWS', 'Git']","['Node.js', 'SQL']","['MongoDB', 'Docker', 'AWS', 'Git']",3,Tech,2000000,8,8,8,0,IT
+3,Full Stack Developer,"['JavaScript', 'React', 'Node.js', 'Python', 'SQL', 'MongoDB', 'Git', 'Docker']","['JavaScript', 'Node.js']","['MongoDB', 'Git', 'Docker']",3,Tech,1800000,9,9,9,0,Software
+4,Software Architect,"['Java', 'Python', 'C++', 'Docker', 'Kubernetes', 'AWS', 'Microservices', 'Git']","['Microservices', 'System Design']","['AWS', 'Docker', 'Kubernetes', 'Git']",2,Tech,2800000,8,9,9,1,Software
+5,Technical Consultant,"['Python', 'Java', 'SQL', 'Excel', 'PowerPoint', 'Git', 'AWS']","['Python', 'SQL']","['Excel', 'PowerPoint', 'AWS']",2,Non-Tech,1500000,7,7,7,1,IT
+6,QA Engineer,"['Selenium', 'JUnit', 'Python', 'Java', 'JIRA', 'Git', 'TestNG', 'Postman']","['Selenium', 'JUnit']","['Python', 'Java', 'JIRA', 'Git', 'TestNG', 'Postman']",6,Tech,1200000,7,6,8,0,Software
+7,DevOps Engineer,"['Docker', 'Kubernetes', 'AWS', 'Jenkins', 'Terraform', 'Ansible', 'Git', 'Linux']","['Docker', 'Kubernetes']","['Jenkins', 'Terraform', 'Ansible', 'Linux', 'Git']",2,Tech,2000000,9,9,9,0,Software
+8,UX Designer,"['Figma', 'Adobe XD', 'Sketch', 'Photoshop', 'Illustrator', 'InVision', 'Principle']","['Figma', 'Adobe XD']","['Photoshop', 'Illustrator', 'InVision', 'Principle']",2,Non-Tech,1500000,8,8,8,0,E-commerce
+9,Machine Learning Engineer,"['Python', 'TensorFlow', 'PyTorch', 'Scikit-learn', 'Docker', 'AWS', 'Jupyter', 'Git']","['TensorFlow', 'PyTorch']","['Scikit-learn', 'Docker', 'AWS', 'Jupyter', 'Git']",2,Tech,2600000,9,10,10,1,AI
+10,AI Researcher,"['Python', 'TensorFlow', 'PyTorch', 'MATLAB', 'R', 'Jupyter', 'Git', 'Research Tools']","['TensorFlow', 'PyTorch']","['MATLAB', 'R', 'Jupyter', 'Git', 'Research Tools']",1,Tech,2800000,8,10,10,1,AI
+11,Data Scientist,"['Python', 'R', 'Jupyter', 'Pandas', 'Scikit-learn', 'Tableau', 'SQL', 'Git']","['Python', 'R']","['Pandas', 'Scikit-learn', 'Tableau', 'SQL', 'Git']",2,Tech,2400000,9,9,9,0,AI
+12,ML Ops Engineer,"['Python', 'Docker', 'Kubernetes', 'AWS', 'MLflow', 'TensorFlow', 'Git', 'Jenkins']","['MLflow', 'Kubernetes']","['Docker', 'AWS', 'TensorFlow', 'Git', 'Jenkins']",2,Tech,2500000,8,9,10,1,AI
+13,Data Analyst,"['Python', 'R', 'SQL', 'Tableau', 'Power BI', 'Excel', 'Pandas', 'Jupyter']","['SQL', 'Excel']","['Tableau', 'Power BI', 'R', 'Pandas', 'Jupyter']",4,Non-Tech,1300000,9,8,8,0,"Finance, Analytics"
+14,Business Analyst,"['SQL', 'Excel', 'Tableau', 'Power BI', 'JIRA', 'Python', 'R']","['SQL', 'Excel']","['Tableau', 'Power BI', 'JIRA', 'Python', 'R']",4,Non-Tech,1400000,8,8,8,0,"Analytics, Consulting"
+15,BI Developer,"['SQL', 'Tableau', 'Power BI', 'Python', 'ETL Tools', 'Data Warehousing']","['SQL', 'ETL Tools']","['Power BI', 'Data Warehousing', 'Tableau']",4,Non-Tech,1200000,8,7,7,0,Analytics
+16,Financial Analyst,"['Excel', 'SQL', 'Python', 'R', 'Bloomberg Terminal', 'Tableau', 'VBA']","['Financial Modeling', 'Excel']","['Python', 'R', 'Bloomberg Terminal', 'VBA']",5,Non-Tech,1200000,7,7,7,0,Finance
+17,Quantitative Analyst,"['Python', 'R', 'MATLAB', 'C++', 'SQL', 'Bloomberg Terminal', 'Statistics']","['Mathematics', 'Statistics']","['MATLAB', 'C++', 'Bloomberg Terminal']",4,Non-Tech,2400000,7,7,8,1,Finance
+18,Fintech Product Manager,"['SQL', 'Python', 'JIRA', 'Figma', 'Excel', 'Analytics Tools']","['SQL', 'Python']","['JIRA', 'Figma', 'Excel']",2,Non-Tech,3000000,8,9,9,0,Finance
+19,Healthcare Analyst,"['SQL', 'Python', 'R', 'SPSS', 'Tableau', 'Excel', 'SAS']","['SQL', 'Healthcare Data']","['SPSS', 'Tableau', 'Excel', 'Power BI']",3,Non-Tech,1200000,8,9,7,0,Healthcare
+20,Medical Technologist,"['LabVIEW', 'MATLAB', 'Medical Equipment', 'Data Analysis']","['Medical Equipment', 'LabVIEW']","['LabVIEW', 'MATLAB', 'Data Analysis']",5,Tech,750000,7,7,6,0,Healthcare
+21,Biomedical Engineer,"['MATLAB', 'LabVIEW', 'COMSOL', 'ANSYS', 'CAD', 'Python']","['Biomedical Devices', 'MATLAB']","['COMSOL', 'ANSYS', 'CAD', 'Python']",3,Tech,1000000,8,8,8,0,Healthcare
+22,Health Informatics Specialist,"['SQL', 'Python', 'R', 'HL7', 'Epic', 'Cerner', 'SPSS']","['EHR Systems', 'HL7']","['SQL', 'SPSS', 'Python']",3,Tech,1300000,9,9,8,0,Healthcare
+23,Biotech Analyst,"['Python', 'R', 'MATLAB', 'Bioinformatics Tools', 'Statistical Software']","['Bioinformatics Tools', 'MATLAB']","['Statistical Software', 'Excel']",2,Non-Tech,1100000,8,9,8,0,Biotech
+24,Clinical Research Associate,"['SAS', 'SPSS', 'R', 'Excel', 'Clinical Trial Software']","['Clinical Trial Software', 'SAS']","['SPSS', 'Excel']",4,Non-Tech,1000000,8,8,7,0,Biotech
+25,Regulatory Affairs Associate,"['Excel', 'Document Management', 'Regulatory Software']","['Regulatory Software', 'Documentation']","['Excel', 'Document Management']",3,Tech,1200000,7,7,6,0,Biotech
+26,Aerospace Engineer,"['MATLAB', 'ANSYS', 'CATIA', 'SolidWorks', 'Python', 'Simulink']","['ANSYS', 'CATIA']","['SolidWorks', 'Python', 'Simulink']",2,Tech,1800000,7,8,8,0,Aerospace
+27,Flight Systems Analyst,"['MATLAB', 'Simulink', 'Python', 'Flight Analysis Software']","['Flight Analysis Software', 'Simulink']","['MATLAB', 'Python']",3,Non-Tech,1500000,6,7,7,1,Aerospace
+28,Avionics Engineer,"['LabVIEW', 'MATLAB', 'Simulink', 'C++', 'Embedded Systems']","['Avionics Systems', 'Embedded Systems']","['MATLAB', 'Simulink', 'C++']",2,Tech,1500000,7,8,7,0,Aerospace
+29,Aviation Systems Analyst,"['MATLAB', 'Python', 'Aviation Software', 'Data Analysis']","['Aviation Software', 'Data Analysis']","['Python', 'Excel']",3,Non-Tech,1400000,7,7,7,1,Aviation
+30,Flight Safety Officer,"['Data Analysis Tools', 'Safety Management Software', 'Excel']","['Safety Management Software', 'Aviation Safety']","['Excel', 'Safety Reporting Tools']",3,Non-Tech,1700000,6,6,6,2,Aviation
+31,Airline Ops Manager,"['Excel', 'Operations Software', 'Data Analysis', 'SQL']","['Operations Software', 'Resource Planning']","['SQL', 'Excel']",4,Tech,1500000,6,6,6,1,Aviation
+32,Automotive Engineer,"['CATIA', 'MATLAB', 'SolidWorks', 'AutoCAD', 'Simulink', 'Python']","['CATIA', 'SolidWorks']","['MATLAB', 'Simulink', 'Python']",3,Tech,1300000,7,8,8,0,Automotive
+33,Vehicle Dynamics Engineer,"['MATLAB', 'Simulink', 'IPG CarMaker', 'Vehicle Simulation']","['Vehicle Simulation', 'MATLAB']","['IPG CarMaker', 'Data Acquisition']",2,Tech,1500000,7,8,8,0,Automotive
+34,EV Systems Developer,"['MATLAB', 'Simulink', 'Python', 'Battery Management Systems']","['Battery Management Systems', 'Power Electronics']","['Python', 'Simulink']",2,Tech,1900000,9,10,9,0,Automotive
+35,Vehicle Design Engineer,"['CATIA', 'SolidWorks', 'AutoCAD', 'MATLAB', 'Design Tools']","['Automotive Design', 'CATIA']","['MATLAB', 'AutoCAD']",2,Tech,1500000,7,8,8,0,Automotive
+36,Energy Analyst,"['MATLAB', 'Python', 'R', 'Excel', 'Energy Modeling Software']","['Energy Modeling Software', 'Excel']","['Python', 'R']",4,Non-Tech,1300000,8,9,7,0,Energy
+37,Power Systems Engineer,"['MATLAB', 'ETAP', 'PSCAD', 'Simulink', 'Power System Software']","['ETAP', 'PSCAD']","['Simulink', 'Power System Software']",3,Tech,1400000,8,9,8,0,Energy
+38,Sustainability Consultant,"['Excel', 'Python', 'R', 'Life Cycle Assessment Tools']","['Life Cycle Assessment Tools', 'Carbon Accounting']","['Excel', 'Python', 'R']",3,Tech,1300000,9,10,9,0,"Energy, Environmental"
+39,Site Engineer,"['AutoCAD', 'MS Project', 'Excel', 'Construction Software']","['AutoCAD', 'Construction Software']","['MS Project', 'Excel']",5,Tech,1000000,6,6,6,0,Construction
+40,Project Manager,"['MS Project', 'Excel', 'AutoCAD', 'Project Management Software']","['MS Project', 'Primavera']","['Excel', 'Project Management Software']",2,Non-Tech,1800000,8,8,7,1,Construction
+41,Structural Engineer,"['STAAD Pro', 'ETABS', 'AutoCAD', 'ANSYS', 'SAP2000']","['STAAD Pro', 'ETABS']","['SAP2000', 'ANSYS']",4,Tech,1100000,6,7,6,0,Construction
+42,Civil Engineer,"['AutoCAD', 'STAAD Pro', 'ETABS', 'Civil 3D', 'MS Project']","['AutoCAD Civil 3D', 'Revit']","['MS Project', 'Excel']",5,Tech,1100000,6,7,6,0,Civil Engineering
+43,Civil Consultant,"['AutoCAD', 'STAAD Pro', 'ETABS', 'Excel', 'Civil Design Software']","['Civil Design Software', 'STAAD Pro']","['Excel', 'Civil 3D']",4,Tech,1000000,6,7,6,1,Civil Engineering
+44,Project Planner,"['MS Project', 'Primavera', 'Excel', 'Planning Software']","['Primavera', 'MS Project']","['Excel', 'Planning Software']",3,Non-Tech,1200000,7,7,6,0,Civil Engineering
+45,Urban Development Analyst,"['GIS Software', 'AutoCAD', 'Urban Planning Tools']","['GIS Software', 'Urban Planning Tools']","['Excel', 'Tableau']",3,Non-Tech,1200000,7,8,7,0,Civil Engineering
+46,Production Engineer,"['AutoCAD', 'SolidWorks', 'MATLAB', 'Manufacturing Software', 'Lean Tools']","['Lean Tools', 'Manufacturing Software']","['SolidWorks', 'Excel']",5,Tech,1100000,6,6,6,0,Manufacturing
+47,Process Engineer,"['MATLAB', 'Aspen Plus', 'AutoCAD', 'Process Simulation']","['Aspen Plus', 'MATLAB']","['AutoCAD', 'Excel']",4,Tech,1200000,7,7,7,0,Manufacturing
+48,Manufacturing Engineer,"['AutoCAD', 'SolidWorks', 'MATLAB', 'Manufacturing Systems']","['CNC/Automation', 'Manufacturing Systems']","['Excel', 'SolidWorks']",5,Tech,1200000,6,7,7,0,Manufacturing
+49,Embedded Systems Engineer,"['C++', 'C', 'Arduino IDE', 'Keil', 'Embedded Systems']","['Embedded C', 'Arduino IDE']","['Keil', 'C++']",2,Tech,1650000,8,9,9,0,Electronics
+50,Electronics Design Engineer,"['Altium', 'KiCad', 'LTspice', 'MATLAB', 'PCB Design']","['Circuit Design', 'PCB Design']","['MATLAB', 'LTspice']",3,Tech,1400000,7,8,8,1,Electronics
+51,VLSI Engineer,"['Cadence', 'Synopsys', 'Verilog', 'VHDL', 'VLSI Tools']","['Verilog', 'VHDL']","['Cadence', 'Synopsys']",2,Tech,2400000,8,9,9,0,Electronics
+52,Electronics Engineer,"['MATLAB', 'LTspice', 'Multisim', 'PCB Design', 'Embedded Systems']","['Analog Circuits', 'Digital Logic']","['Multisim', 'MATLAB']",3,Tech,1400000,7,8,8,0,Electronics
+53,Chip Design Engineer,"['Cadence', 'Synopsys', 'Verilog', 'VHDL', 'IC Design Tools']","['IC Design Tools', 'RTL Coding']","['Quartus', 'Synopsys']",2,Tech,2600000,8,9,9,0,Semiconductors
+54,ASIC/FPGA Developer,"['Verilog', 'VHDL', 'Xilinx Vivado', 'Quartus', 'FPGA Tools']","['Verilog', 'Xilinx Vivado']","['Quartus', 'Debugging Tools']",2,Tech,2400000,8,9,9,0,Semiconductors
+55,Semiconductor Process Engineer,"['Process Simulation', 'Statistical Analysis', 'Semiconductor Tools']","['Semiconductor Fabrication', 'SPC']","['Microscopy', 'Excel']",3,Tech,2200000,8,9,8,0,Semiconductors
+56,Automation Engineer,"['PLC', 'SCADA', 'LabVIEW', 'MATLAB', 'Automation Software']","['PLC', 'SCADA']","['LabVIEW', 'Python']",6,Tech,1400000,8,9,8,0,Robotics
+57,Control Systems Engineer,"['MATLAB', 'Simulink', 'LabVIEW', 'Control Design', 'PLC']","['MATLAB/Simulink', 'Control Theory']","['LabVIEW', 'PLC']",3,Tech,1400000,7,8,8,0,Robotics
+58,Network Engineer,"['Cisco Tools', 'Wireshark', 'Network Simulators', 'Python', 'Linux']","['Cisco Tools', 'Networking Protocols']","['Wireshark', 'Linux']",4,Tech,1100000,8,8,8,0,Telecom
+59,Telecom Analyst,"['MATLAB', 'Python', 'Telecom Analysis Tools', 'Network Planning']","['Telecom Analysis Tools', 'OSS/BSS Systems']","['Excel', 'SQL']",4,Non-Tech,1000000,7,8,8,0,Telecom
+60,RF Engineer,"['RF Design Tools', 'MATLAB', 'Antenna Design Software', 'Spectrum Analyzers']","['Antenna Design', 'RF Circuit Tools']","['Spectrum Analyzers', 'HFSS']",3,Tech,1400000,7,8,8,0,Telecom
+61,Strategy Consultant,"['Excel', 'PowerPoint', 'SQL', 'Tableau', 'Python']","['Strategic Analysis', 'Industry Knowledge']","['Excel', 'Visualization Tools']",2,Non-Tech,2400000,7,8,8,1,Consulting
+62,Business Analyst,"['SQL', 'Excel', 'Tableau', 'Power BI', 'JIRA', 'Python', 'R']","['SQL', 'Excel']","['Tableau', 'Power BI', 'JIRA', 'Python', 'R']",4,Non-Tech,1400000,8,8,8,0,"Analytics, Consulting"
+63,Operations Consultant,"['Excel', 'Process Modeling', 'Six Sigma Tools', 'SQL']","['Process Improvement', 'Operations Research']","['Excel', 'Project Management Tools']",3,Non-Tech,1800000,7,7,7,1,Consulting
+64,Operations Analyst,"['Excel', 'SQL', 'Python', 'Operations Research Tools']","['SQL', 'Excel']","['Excel', 'Operations Research Tools']",4,Non-Tech,1500000,7,7,7,0,Analytics
+65,Innovation Strategist,"['Excel', 'PowerPoint', 'Data Analysis', 'Research Tools']","['Innovation Management', 'Tech Scouting']","['Excel', 'Research Tools']",2,Non-Tech,1700000,7,8,8,1,Consulting
+66,Founder's Associate,"['Excel', 'Python', 'SQL', 'Analytics Tools', 'Business Tools']","['Business Planning', 'Financial Modeling']","['Excel', 'CRM Tools']",3,Non-Tech,900000,7,8,8,0,Startups
+67,Growth Hacker,"['Google Analytics', 'SQL', 'Python', 'Marketing Tools', 'A/B Testing']","['SEO/SEM', 'Analytics Tools']","['Conversion Tools', 'Excel']",2,Non-Tech,1600000,8,9,9,0,Startups
+68,Product Designer,"['Figma', 'Adobe XD', 'Sketch', 'Prototyping Tools', 'Design Systems']","['Prototyping', 'Figma']","['Design Systems', 'Adobe XD']",2,Non-Tech,1700000,8,9,9,0,"Startups, E-commerce"
+69,Supply Chain Analyst,"['SAP', 'Excel', 'SQL', 'Python', 'Supply Chain Software']","['Supply Chain Software', 'ERP']","['Excel', 'SAP']",4,Non-Tech,1200000,8,8,7,0,Logistics
+70,Logistics Manager,"['WMS', 'TMS', 'Excel', 'SAP', 'Logistics Software']","['Logistics Software', 'TMS']","['Excel', 'WMS']",5,Non-Tech,1200000,7,7,6,1,Logistics
+71,Warehouse Ops Specialist,"['WMS', 'Excel', 'Inventory Management', 'Operations Software']","['WMS Tools', 'Inventory Control']","['Excel', 'Safety Tools']",6,Non-Tech,800000,6,6,6,0,Logistics
+72,Supply Chain Manager,"['SAP', 'Excel', 'Supply Chain Planning', 'ERP Systems']","['ERP Systems', 'Inventory Strategies']","['Excel', 'Continuous Improvement Tools']",4,Non-Tech,1800000,8,8,7,0,FMCG
+73,Logistics Coordinator,"['Excel', 'Logistics Software', 'Tracking Systems']","['Logistics Software', 'Docs Handling']","['Excel', 'Tracking Systems']",5,Non-Tech,1100000,6,7,6,0,Logistics
+74,Brand Manager,"['Excel', 'Market Research Tools', 'Analytics', 'Marketing Software']","['Market Research', 'Brand Strategy']","['Excel', 'Analytics Tools']",3,Non-Tech,1800000,7,8,7,1,FMCG
+75,Inventory Analyst,"['Excel', 'Inventory Management', 'SQL', 'Forecasting Tools']","['ERP', 'Excel']","['Excel', 'Forecasting Tools']",5,Non-Tech,900000,6,6,6,0,Retail
+76,Retail Ops Manager,"['Retail Management Software', 'Excel', 'POS Systems']","['Retail Management Software', 'POS Systems']","['Excel', 'POS Tools']",5,Tech,1000000,6,6,6,1,Retail
+77,E-commerce Strategist,"['Google Analytics', 'E-commerce Platforms', 'SQL', 'Marketing Tools']","['E-commerce Platforms', 'Google Analytics']","['A/B Testing', 'SQL']",3,Non-Tech,1500000,8,9,9,1,E-commerce
+78,Defense Research Engineer,"['MATLAB', 'C++', 'Simulink', 'Defense Systems', 'Research Tools']","['Defense Systems', 'MATLAB']","['Simulink', 'C++']",2,Tech,1800000,7,8,8,2,Defense
+79,Avionics Systems Analyst,"['MATLAB', 'Simulink', 'Avionics Software', 'Testing Tools']","['Avionics Software', 'Simulink']","['Testing Tools', 'Excel']",3,Non-Tech,1400000,7,8,7,1,Defense
+80,Radar Systems Developer,"['MATLAB', 'C++', 'Signal Processing', 'Radar Software']","['Radar Software', 'Signal Processing']","['C++', 'Testing Tools']",2,Tech,2000000,7,8,8,2,Defense
+81,Security Analyst,"['Security Tools', 'SIEM', 'Python', 'Network Security']","['SIEM Tools', 'Firewalls']","['Python', 'Network Security Tools']",3,Non-Tech,1800000,9,9,9,0,Cybersecurity
+82,Cybersecurity Consultant,"['Security Frameworks', 'Python', 'Security Assessment Tools']","['Penetration Testing', 'Security Frameworks']","['Python', 'Incident Response Tools']",2,Tech,2200000,9,10,10,1,Cybersecurity
+83,Program Officer,"['Excel', 'Project Management', 'Data Analysis', 'Reporting Tools']","['Program Planning', 'Budgeting Tools']","['Excel', 'Reporting Tools']",4,Non-Tech,1000000,6,7,6,2,NGOs
+84,Sustainability Officer,"['Excel', 'Environmental Software', 'Life Cycle Assessment']","['Sustainability Planning', 'Environmental Tools']","['Excel', 'Stakeholder Tools']",3,Tech,1200000,8,9,8,1,NGOs
+85,E-commerce Manager,"['E-commerce Platforms', 'Google Analytics', 'SQL', 'Marketing Tools']","['E-commerce Platforms', 'Merchandising']","['Excel', 'Analytics Tools']",3,Non-Tech,1600000,8,9,8,1,E-commerce
+86,Marine Engineer,"['AutoCAD', 'ANSYS', 'Marine Design Software', 'MATLAB']","['Marine Design Software', 'Corrosion Control']","['AutoCAD', 'MATLAB']",3,Tech,1300000,6,7,6,0,Marine
+87,Naval Architect,"['Maxsurf', 'Rhino', 'AutoCAD', 'Naval Design Software']","['Ship Design', 'Hydrodynamics']","['Maxsurf', 'Rhino']",3,Tech,1200000,6,7,6,0,Marine
+88,Port Operations Manager,"['Port Management Software', 'Excel', 'Operations Tools']","['Port Operations Software', 'Supply Chain Knowledge']","['Excel', 'Customs Tools']",4,Non-Tech,1200000,6,6,6,2,Marine
+89,Environmental Engineer,"['AutoCAD', 'EPANET', 'Environmental Modeling', 'GIS']","['Environmental Modeling', 'GIS']","['EPANET', 'Excel']",3,Tech,1100000,8,9,8,0,Environmental
+90,Climate Analyst,"['Python', 'R', 'Climate Modeling', 'Statistical Analysis']","['Climate Models', 'Statistical Analysis']","['Python', 'R']",2,Non-Tech,1200000,9,10,9,0,Environmental
+91,Real Estate Analyst,"['Excel', 'Real Estate Software', 'Market Analysis Tools']","['Real Estate Software', 'Financial Modeling']","['Excel', 'Market Analysis Tools']",4,Non-Tech,1200000,6,7,6,0,Real Estate
+92,IoT Systems Engineer,"['Arduino', 'Raspberry Pi', 'Python', 'IoT Platforms', 'MQTT']","['IoT Protocols', 'Sensor Integration']","['Arduino', 'Raspberry Pi']",2,Tech,1600000,9,10,9,0,IoT
+93,Embedded Systems Developer,"['C++', 'C', 'Arduino IDE', 'Embedded Development']","['Embedded Development', 'Arduino IDE']","['Git', 'C++']",2,Tech,1600000,8,9,9,0,IoT
+94,Firmware Engineer,"['C', 'C++', 'Assembly', 'Embedded Systems', 'Debugging Tools']","['Low-level Programming', 'Embedded Systems']","['Debugging Tools', 'Git']",2,Tech,1600000,8,9,9,0,IoT
+95,Research Scientist,"['Python', 'R', 'MATLAB', 'Statistical Analysis', 'Research Software']","['Experimental Design', 'Statistical Analysis']","['Python', 'Research Tools']",1,Tech,2000000,8,9,9,2,R&D
+96,Lab Engineer,"['LabVIEW', 'MATLAB', 'Instrumentation', 'Data Analysis']","['Lab Equipment Operation', 'Instrumentation']","['MATLAB', 'LabVIEW']",3,Tech,800000,7,7,7,0,R&D
+97,Research Engineer,"['MATLAB', 'Python', 'Research Tools', 'Simulation Software']","['Prototype Development', 'Simulation Software']","['DAQ', 'Documentation Tools']",2,Tech,1800000,8,9,9,1,R&D
+98,Materials Engineer,"['Materials Simulation', 'ANSYS', 'Materials Testing']","['Materials Testing', 'Materials Simulation']","['ANSYS', 'Microscopy']",3,Tech,1700000,7,8,8,0,R&D
+99,Design Engineer,"['CAD Software', 'SolidWorks', 'AutoCAD', 'Design Tools']","['CAD', 'Mechanical Design']","['SolidWorks', 'ANSYS']",3,Tech,1500000,7,8,8,0,Design
+100,System Administrator,"['Linux', 'Windows Server', 'Networking', 'System Management']","['Linux', 'Windows Server']","['Virtualization', 'Scripting']",4,Tech,1100000,8,8,8,1,Software
+101,Chemical Engineer,"['Aspen Plus', 'MATLAB', 'Chemical Process Software', 'Process Design']","['Aspen Plus', 'Process Simulation']","['MATLAB', 'Process Design Tools']",4,Tech,1300000,6,7,7,0,Chemical
+102,Industrial Engineer,"['Excel', 'Operations Research', 'Six Sigma', 'Process Optimization']","['Process Optimization', 'Lean Principles']","['Six Sigma', 'Excel']",4,Tech,1200000,6,7,7,0,Manufacturing
